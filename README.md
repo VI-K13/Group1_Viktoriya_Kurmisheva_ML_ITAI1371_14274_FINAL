@@ -16,7 +16,9 @@ This project explores how machine learning can predict disease outcomes using pa
 | [Report](Report/) | [Final project report](Report/Final_Report_Group1_ITAI1371.pdf) |
 | [Presentation](Presentation/) | [Four-slide project presentation](Presentation/Group1_Final_ML_Presentation_ITAI1371.pdf) |
 | [Journals](Journals/) | [Contribution Journal](Journals/FinalJournal_C_Group1_ITAI1371.pdf) and [Reflection Journal](Journals/FinalJournal_R_Group1_ITAI1371.pdf) |
-| [Model Comparison](Model_Comparison/) | [Excel comparison table](Model_Comparison/Group1_ModelDiscussionGuideline.xlsx) and PDF version |
+| [Model Comparison](Model_Comparison/) | [Excel comparison table](Model_Comparison/Group1_ModelDiscussionGuideline.xlsx), [Validation Results](Model_Comparison/Group1_ModelDiscussionGuideline_Validation.pdf), and [Testing Results](Model_Comparison/Group1_ModelDiscussionGuideline_Test.pdf) |
+
+The [requirements.txt](requirements.txt) file lists the Python libraries needed to run the notebook.
 
 ## Dataset and Preprocessing
 
